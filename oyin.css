@@ -1,0 +1,36 @@
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    section{
+        background-image: url(image/image.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    section div{
+        background-color: rgba(0, 0, 0, 0.375);
+        height: 100vh;
+        padding: 400px;
+        text-align: center;
+    }
+
+    section a{
+        color: white;
+        text-decoration: none;
+        font-size: 80px;
+      /* margin-top: 400px;   */
+    }
+
+    /*media query starts here */
+    @media screen and (max-width: 768px){
+        section div{
+            padding: 200px;
+        }
+
+        section a{
+            font-size: 50px;
+        }
+    }
+
